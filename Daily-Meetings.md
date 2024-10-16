@@ -84,3 +84,29 @@ Syed Shahzaib Azmat
 Did: worked on profile page, added features and components<br/>
 Plan: utilize learned languages to build components<br/>
 Issues: strange functionalities working differently and in ways they should not<br/>
+
+# October 3rd, 2024
+Ibrahim Ivan <br/>
+Did: setup registration page and ability to log logins and accounts in Firebase<br/>
+Plan: improve knowledge of Firebase<br/>
+Issues: registration page took longer than expected<br/>
+
+Mikolaj Sobiesiuk <br/>
+Did: worked on platform home page<br/>
+Plan: improve main page of website<br/>
+Issues: fixing up movie home page <br/>
+
+Omair Hashmi <br/>
+Did: firebase logging of accounts <br/>
+Plan: improve knowledge of firebase <br/>
+Issues: properly logging logins and new account registrations sometimes buggy <br/>
+
+Ebaad Aziz <br/>
+Did: worked on search <br/>
+Plan: learn JS and React and improve search<br/>
+Issues: fixing search bar, suggestions in dropdown<br/>
+
+Syed Shahzaib Azmat <br/>
+Did: learned more css and JS and React <br/>
+Plan: improve profile page <br/>
+Issues: learning css and how to implement my vision of profile page<br/>
