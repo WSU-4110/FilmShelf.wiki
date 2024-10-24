@@ -162,9 +162,9 @@ Plan: make sure everything works and meshes together well without conflicting <b
 Issue: search bar was very large, taking up entire screen, fixing that <br/>
 
 Syed Shahzaib Azmat <br/>
-Did:  <br/>
-Plan:  <br/>
-Issue:  <br/>
+Did: learning about APIs and MDB and things like flexbox, css styling, working on improving profile page <br/>
+Plan: created mockup of redesigned profile page in HTML, need to translate into React JSX <br/>
+Issue: finding things to improve, adding pathing to buttons, sizing cards and images <br/>
 
 # October 17th, 2024
 No meeting occurred, team has their assignments.
