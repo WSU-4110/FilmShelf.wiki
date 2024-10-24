@@ -110,3 +110,114 @@ Syed Shahzaib Azmat <br/>
 Did: learned more css and JS and React <br/>
 Plan: improve profile page <br/>
 Issues: learning css and how to implement my vision of profile page<br/>
+
+# October 8th, 2024
+Ibrahim Ivan <br/>
+Did:  Prep for Sprint 2 <br/>
+Plan:  keep working on improving firebase and logging of information <br/>
+Issue: firebase not cooperating <br/>
+
+Mikolaj Sobiesiuk <br/>
+Did: prep for Sprint 2 <br/>
+Plan:  improvements on home page <br/>
+Issue:  home page template not formatting properly <br/>
+
+Omair Hashmi <br/>
+Did:  prep for sprint 2 <br/>
+Plan:  improve firebase, learn how to use TMDB api <br/>
+Issue:  none <br/>
+
+Ebaad Aziz <br/>
+Did:  prep for sprint 2 <br/>
+Plan:  work on search bar and search results drop down <br/>
+Issue:  dropdown not working for some reason <br/>
+
+Syed Shahzaib Azmat <br/>
+Did:  prep for sprint 2 <br/>
+Plan:  learn more css and jsx and MDB for react to improve profile page <br/>
+Issue:  formatting images proving to be difficult <br/>
+
+# October 11th, 2024
+No meeting occurred, team has their assignments.
+
+# October 15th, 2024
+Ibrahim Ivan <br/>
+Did: catch up to what everyone else was doing, working on movie genre filter, and movies page <br/>
+Plan: keep working on filter and movies page <br/>
+Issue:  <br/>
+
+Mikolaj Sobiesiuk <br/>
+Did: added css styling, animations, and more to home page and home page items as well as featured movies <br/>
+Plan: keep working and improving home page <br/>
+Issue: swiper panel api not working, finding fix <br/>
+
+Omair Hashmi <br/>
+Did: added basic movie information page and ability to add ratings which show up under movies watched when logged in <br/>
+Plan: change static values in profile page to values that get updated with activities that occur throughout the page <br/>
+Issue: making sure API values were properly working and displayed on front end <br/>
+
+Ebaad Aziz <br/>
+Did: search bar and search results in dropdown and search button implementation <br/>
+Plan: make sure everything works and meshes together well without conflicting <br/>
+Issue: search bar was very large, taking up entire screen, fixing that <br/>
+
+Syed Shahzaib Azmat <br/>
+Did:  <br/>
+Plan:  <br/>
+Issue:  <br/>
+
+# October 17th, 2024
+No meeting occurred, team has their assignments.
+
+# October 22nd, 2024
+Ibrahim Ivan <br/>
+Did: Movie genre filter <br/>
+Plan: prepare for presentation <br/>
+Issue: filter was not working for some reason <br/>
+
+Mikolaj Sobiesiuk <br/>
+Did: Improvements to home page <br/>
+Plan: prepare for presentation <br/>
+Issue: none <br/>
+
+Omari Hashmi <br/>
+Did: added updating info to profile page for analytics, helped with movies page and movie filter
+Plan: prepare for presentation <br/>
+Issue: random components breaking, missing packages used by other teammates <br/>
+
+Ebaad Aziz <br/>
+Did: search functionality, search dropdown, search results <br/>
+Plan: prepare for presentation <br/>
+Issue: search results not showing and formatting properly, had to fix<br/>
+
+Syed Shahzaib Azmat <br/>
+Did: improvements and finalization for profile page, added profile settings page and basic mockup with buttons and user info <br/>
+Plan: prepare for presentation <br/>
+Issue: html to react jsx is difficult, had to find workarounds<br/>
+
+# October 24th, 2024
+Ibrahim Ivan <br/>
+Did: Presentation, helped team merge code and fix conflicts <br/>
+Plan: Prepare for Sprint 3, assign issue and start working <br/>
+Issue: some merges caused conflicts and had to put some time fixing those <br/>
+
+Mikolaj Sobiesiuk <br/>
+Did: Presentation, helped team merge code and fix conflicts <br/>
+Plan: Prepare for Sprint 3, assign issue and start working <br/>
+Issue: some merges caused conflicts and had to put some time fixing those <br/>
+
+Omair Hashmi <br/>
+Did: Presentation, helped team merge code and fix conflicts <br/>
+Plan: Prepare for Sprint 3, assign issue and start working <br/>
+Issue: some merges caused conflicts and had to put some time fixing those <br/>
+
+Ebaad Aziz <br/>
+Did: Presentation, helped team merge code and fix conflicts <br/>
+Plan: Prepare for Sprint 3, assign issue and start working <br/>
+Issue: some merges caused conflicts and had to put some time fixing those <br/>
+
+Syed Shahzaib Azmat <br/>
+Did: Presentation, helped team merge code and fix conflicts <br/>
+Plan: Prepare for Sprint 3, assign issue and start working <br/>
+Issue: some merges caused conflicts and had to put some time fixing those <br/>
+
