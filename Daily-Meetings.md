@@ -221,3 +221,69 @@ Did: Presentation, helped team merge code and fix conflicts <br/>
 Plan: Prepare for Sprint 3, assign issue and start working <br/>
 Issue: some merges caused conflicts and had to put some time fixing those <br/>
 
+# October 28, 2024
+# October 31, 2024
+
+# November 5, 2024
+Ibrahim Ivan <br/>
+Did: worked on assigned feature <br/>
+Plan: continue to improve function, start thinking of presentation <br/>
+Issue: nothing major <br/>
+
+Mikolaj Sobiesiuk <br/>
+Did: worked on assigned feature <br/>
+Plan: continue to improve function, start thinking of presentation <br/>
+Issue: nothing major <br/>
+
+Omair Hashmi <br/>
+Did: worked on assigned feature <br/>
+Plan: continue to improve function, start thinking of presentation <br/>
+Issue: nothing major <br/>
+
+Ebaad Aziz <br/>
+Did: worked on assigned feature <br/>
+Plan: continue to improve function, start thinking of presentation <br/>
+Issue: nothing major <br/>
+
+Syed Shahzaib Azmat <br/>
+Did: worked on assigned feature <br/>
+Plan: continue to improve function, start thinking of presentation <br/>
+Issue: nothing major <br/>
+
+# November 7, 2024
+No meeting occurred
+
+# November 12, 2024
+Ibrahim Ivan <br/>
+Did:  Prepare code for merge <br/>
+Plan: Prepare for presentation <br/>
+Issue: none <br/>
+
+Mikolaj Sobiesiuk <br/>
+Did:  Prepare code for merge <br/>
+Plan: Prepare for presentation <br/>
+Issue: none <br/>
+
+Omair Hashmi <br/>
+Did:  Prepare code for merge <br/>
+Plan: Prepare for presentation <br/>
+Issue: none <br/>
+
+Ebaad Aziz <br/>
+Did:  Prepare code for merge <br/>
+Plan: Prepare for presentation <br/>
+Issue: none <br/>
+
+Syed Shahzaib Azmat <br/>
+Did:  Prepare code for merge <br/>
+Plan: Prepare for presentation <br/>
+Issue: none <br/>
+
+# November 14, 2024
+Merge code to main and Presentation Day
+
+# November 19, 2024
+No meeting done
+
+# November 21, 2024
+Class cancelled, team has their assignments
