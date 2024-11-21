@@ -1,4 +1,4 @@
-# September 10th, 2024
+# September 10, 2024
 Ibrahim Ivan <br/>
 Did: talked about srs requirements, initial ideas for project vision<br/>
 Plan: study html, css, react, javaScript<br/>
@@ -24,16 +24,16 @@ Did: talked about srs requirements, initial ideas for project vision<br/>
 Plan: study html, css, react, javaScript<br/>
 Issues: trial and error testing while learning<br/>
 
-# September 12th, 2024
+# September 12, 2024
 - No meeting occurred
 
-# September 17th, 2024
+# September 17, 2024
 
-# September 19th, 2024
+# September 19, 2024
 
-# September 24th, 2024
+# September 24, 2024
 
-# September 26th, 2024
+# September 26, 2024
 Ibrahim Ivan <br/>
 Did: learned about how to setup environments and assisted team members on installing proper packages and languages<br/>
 Plan: use online resources to learn how to setup environments<br/>
@@ -59,7 +59,7 @@ Did: setup machine for coding environment<br/>
 Plan: work with Ivan to setup languages and packages for project<br/>
 Issues: none<br/>
 
-# October 1st, 2024
+# October 1, 2024
 Ibrahim Ivan <br/>
 Did: assisted team members set up their machines with the proper environments to start working on project, started working on login page, setup router for different pages<br/>
 Plan: make sure team members have systems set up to start coding<br/>
@@ -85,7 +85,7 @@ Did: worked on profile page, added features and components<br/>
 Plan: utilize learned languages to build components<br/>
 Issues: strange functionalities working differently and in ways they should not<br/>
 
-# October 3rd, 2024
+# October 3, 2024
 Ibrahim Ivan <br/>
 Did: setup registration page and ability to log logins and accounts in Firebase<br/>
 Plan: improve knowledge of Firebase<br/>
@@ -111,7 +111,7 @@ Did: learned more css and JS and React <br/>
 Plan: improve profile page <br/>
 Issues: learning css and how to implement my vision of profile page<br/>
 
-# October 8th, 2024
+# October 8, 2024
 Ibrahim Ivan <br/>
 Did:  Prep for Sprint 2 <br/>
 Plan:  keep working on improving firebase and logging of information <br/>
@@ -137,10 +137,10 @@ Did:  prep for sprint 2 <br/>
 Plan:  learn more css and jsx and MDB for react to improve profile page <br/>
 Issue:  formatting images proving to be difficult <br/>
 
-# October 11th, 2024
+# October 11, 2024
 No meeting occurred, team has their assignments.
 
-# October 15th, 2024
+# October 15, 2024
 Ibrahim Ivan <br/>
 Did: catch up to what everyone else was doing, working on movie genre filter, and movies page <br/>
 Plan: keep working on filter and movies page <br/>
@@ -166,10 +166,10 @@ Did: learning about APIs and MDB and things like flexbox, css styling, working o
 Plan: created mockup of redesigned profile page in HTML, need to translate into React JSX <br/>
 Issue: finding things to improve, adding pathing to buttons, sizing cards and images <br/>
 
-# October 17th, 2024
+# October 17, 2024
 No meeting occurred, team has their assignments.
 
-# October 22nd, 2024
+# October 22, 2024
 Ibrahim Ivan <br/>
 Did: Movie genre filter <br/>
 Plan: prepare for presentation <br/>
@@ -195,7 +195,7 @@ Did: improvements and finalization for profile page, added profile settings page
 Plan: prepare for presentation <br/>
 Issue: html to react jsx is difficult, had to find workarounds<br/>
 
-# October 24th, 2024
+# October 24, 2024
 Ibrahim Ivan <br/>
 Did: Presentation, helped team merge code and fix conflicts <br/>
 Plan: Prepare for Sprint 3, assign issue and start working <br/>
